@@ -1,0 +1,2 @@
+date_utc,us_market_open,nav_total,nav_stock,nav_crypto,ret_total,ret_stock,ret_crypto,dd_total,uw_days,rolling_corr_90d,erc_w_stock,erc_w_crypto,turnover_cost_bps,kill_switch,signal_commitment,prev_hash,row_hash
+2026-12-17,1,100.000000,100.000000,100.000000,0.000000,0.000000,0.000000,0.000000,0,,0.6500,0.3500,0.00,NORMAL,d2b37f995b2b3fb1d76ccd1638bd8d43fe00909e2644326d14c4163f44dbb036,0000000000000000000000000000000000000000000000000000000000000000,a7d2e92075b3eee542712bcb0c1427d01acb74cc668d93ee807a80277b91fdb2
