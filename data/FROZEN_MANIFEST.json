@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.0",
+  "created_utc": "2026-12-18T15:29:09Z",
+  "oos_genesis_date": "2026-12-16",
+  "frozen_strategy_file": "src/frozen_strategy_orig.py",
+  "frozen_strategy_sha256": "1c74929609c9562a4f68f6cc67b15c267bb3ee9258d0d87eb7cd09e1c5e3817e",
+  "genesis_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "models": {
+    "tier1": "PROD-S (S-A0: top_k=2, 4-tranche, VolCap 14%, rt=10bp, db=4%) + PROD-C v1 (Dyn8 c0_bin2060, VT20, cap=20%, rt=20bp, rel_db=10%) + blend_zero_margin(60d ERC, cap=50%)",
+    "tier2": "PROD-S (S-A0) + Unbiased BTC+ETH (c1_ens3, VT45, cap=50%, port_vol_cap=25%, rt=20bp, rel_db=10%) + blend_zero_margin(60d ERC, cap=50%)"
+  },
+  "guardrails": {
+    "dd_warn": -0.19,
+    "dd_emergency": -0.24,
+    "uw_emergency_days": 460,
+    "corr_warn": 0.45
+  }
+}
