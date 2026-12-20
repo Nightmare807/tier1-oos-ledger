@@ -51,4 +51,6 @@
 
 [수익 원장](data/nav_ledger.csv) · [신호 원장](data/signals.csv) · [계산 기준](methodology.md) · [직접 검증](verification.md) · [월간](monthly_reports) · [연간](annual_reports) · [집계 JSON](performance_summary.json)
 
+최신 원장 지문은 `fb38f8556369184e…` 이다. 원본 지문과 인증 응답은 [시각 인증 기록](timestamp_proofs)에서 확인할 수 있다.
+
 데이터가 부족한 기간의 수치는 잠정치다. 실거래의 수수료·세금·유동성·자금 이동 조건에 따라 실제 결과는 달라질 수 있다.
