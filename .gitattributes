@@ -1,0 +1,4 @@
+* text=auto eol=lf
+timestamp_proofs/*.json -text
+timestamp_proofs/*.tsr binary
+*.png binary
