@@ -1,18 +1,1 @@
-{
-  "schema_version": "2.0",
-  "created_utc": "2026-12-18T15:29:09Z",
-  "oos_genesis_date": "2026-12-16",
-  "frozen_strategy_file": "src/frozen_strategy_orig.py",
-  "frozen_strategy_sha256": "1c74929609c9562a4f68f6cc67b15c267bb3ee9258d0d87eb7cd09e1c5e3817e",
-  "genesis_hash": "0000000000000000000000000000000000000000000000000000000000000000",
-  "models": {
-    "tier1": "PROD-S (S-A0: top_k=2, 4-tranche, VolCap 14%, rt=10bp, db=4%) + PROD-C v1 (Dyn8 c0_bin2060, VT20, cap=20%, rt=20bp, rel_db=10%) + blend_zero_margin(60d ERC, cap=50%)",
-    "tier2": "PROD-S (S-A0) + Unbiased BTC+ETH (c1_ens3, VT45, cap=50%, port_vol_cap=25%, rt=20bp, rel_db=10%) + blend_zero_margin(60d ERC, cap=50%)"
-  },
-  "guardrails": {
-    "dd_warn": -0.19,
-    "dd_emergency": -0.24,
-    "uw_emergency_days": 460,
-    "corr_warn": 0.45
-  }
-}
+{"engine_sha256":"1c74929609c9562a4f68f6cc67b15c267bb3ee9258d0d87eb7cd09e1c5e3817e","format":"sha256-sorted-json-ascii-v1","genesis":"2026-12-16","legacy_count":2,"legacy_head":"1d27e8a635c94a77cafbfe9cea38b263db51aa113d0bb48fe92f55019c9d6a2e","legacy_link":"8a5b6493af706a1afb577b26eb988a302753e4c5a4285b06bce0cfc29802ffca","signal_legacy_count":4,"version":3}
